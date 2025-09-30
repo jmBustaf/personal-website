@@ -1,6 +1,7 @@
 import '@testing-library/jest-dom';
 
-// Mock IntersectionObserver
+// Extender expect con jest-dom matchers
+
 global.IntersectionObserver = class IntersectionObserver {
   constructor() {}
   disconnect() {}
@@ -8,7 +9,6 @@ global.IntersectionObserver = class IntersectionObserver {
   unobserve() {}
 } as unknown as typeof IntersectionObserver;
 
-// Mock ResizeObserver
 global.ResizeObserver = class ResizeObserver {
   constructor() {}
   disconnect() {}
@@ -16,7 +16,6 @@ global.ResizeObserver = class ResizeObserver {
   unobserve() {}
 } as unknown as typeof ResizeObserver;
 
-// Mock matchMedia
 Object.defineProperty(window, 'matchMedia', {
   writable: true,
   value: (query: string) => ({
@@ -31,7 +30,6 @@ Object.defineProperty(window, 'matchMedia', {
   }),
 });
 
-// Mock scrollTo
 Object.defineProperty(window, 'scrollTo', {
   value: () => {},
   writable: true,

@@ -1,0 +1,33 @@
+.card {
+  @apply relative block w-full mx-auto transform transition-all duration-300 ease-out;
+  @apply hover:scale-105 hover:-translate-y-2 animate-slide-up;
+  max-width: 19.375rem;
+}
+
+@media (min-width: 640px) {
+  .card {
+    max-width: 22.875rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .card {
+    max-width: 26.875rem;
+  }
+}
+
+.cardContent {
+  @apply rounded-2xl shadow-lg hover:shadow-2xl border-0;
+  @apply h-64 sm:h-80 md:h-96 lg:h-[28rem];
+  @apply transition-all duration-300 ease-out hover:bg-gray-100/80;
+  @apply flex flex-col bg-cover bg-no-repeat;
+}
+
+.actionBar {
+  @apply absolute bottom-0 left-0 right-0 h-9 bg-white rounded-b-2xl;
+  @apply flex items-center justify-start px-4;
+}
+
+.actionText {
+  @apply text-sm font-medium text-gray-600;
+}

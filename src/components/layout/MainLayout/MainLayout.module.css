@@ -1,0 +1,12 @@
+.mainContainer {
+  @apply min-h-screen bg-white transition-colors duration-300 overflow-x-hidden;
+  @apply flex items-center justify-center;
+}
+
+.contentWrapper {
+  @apply container mx-auto px-4;
+}
+
+.innerContainer {
+  @apply max-w-xs sm:max-w-2xl md:max-w-4xl lg:max-w-5xl mx-auto w-full;
+}

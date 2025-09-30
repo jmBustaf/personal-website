@@ -10,5 +10,4 @@ export interface HomeSection {
 export interface HomeSectionCardProps {
   section: HomeSection;
   delay?: number;
-  onHover?: (isHovered: boolean) => void;
 }

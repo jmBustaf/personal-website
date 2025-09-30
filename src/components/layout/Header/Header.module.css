@@ -1,0 +1,15 @@
+.header {
+  @apply text-center;
+}
+
+.title {
+  @apply text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl;
+  @apply font-bold text-gray-900 mb-1.5 sm:mb-2;
+  @apply leading-tight px-2;
+}
+
+.subtitle {
+  @apply text-sm sm:text-base md:text-lg lg:text-xl text-gray-600;
+  @apply max-w-xs sm:max-w-lg md:max-w-2xl mx-auto;
+  @apply leading-relaxed px-2;
+}

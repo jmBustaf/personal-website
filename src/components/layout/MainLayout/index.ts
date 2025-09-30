@@ -1,0 +1,1 @@
+export { HomeMainLayout } from './MainLayout';

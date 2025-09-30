@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -7,13 +8,25 @@
 @layer base {
   body {
     @apply bg-white text-gray-900 font-sans;
+    font-family: 'Manrope', system-ui, sans-serif;
     font-feature-settings:
       'rlig' 1,
       'calt' 1;
+    transition: background-color 0.3s ease;
+  }
+
+  body.hovered {
+    @apply bg-gray-900;
   }
 
   html {
     scroll-behavior: smooth;
+    min-width: 333px; /* Minimum mobile width */
+  }
+
+  /* Prevent horizontal scroll on very small screens */
+  * {
+    max-width: 100%;
   }
 }
 
@@ -41,4 +54,49 @@
   .btn-secondary {
     @apply inline-flex items-center justify-center rounded-md border border-gray-300 bg-white px-6 py-3 text-sm font-medium shadow-sm transition-colors hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none;
   }
+}
+
+/* Custom Animations */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes gradientX {
+  0%,
+  100% {
+    background-size: 200% 200%;
+    background-position: left center;
+  }
+  50% {
+    background-size: 200% 200%;
+    background-position: right center;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.6s ease-out;
+}
+
+.animate-gradient-x {
+  animation: gradientX 3s ease infinite;
 }

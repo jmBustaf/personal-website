@@ -1,0 +1,2 @@
+# This file tells GitHub Pages to not process the site with Jekyll
+# Since we're using a SPA (Single Page Application) built with Vite

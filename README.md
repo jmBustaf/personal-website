@@ -1,73 +1,153 @@
-# React + TypeScript + Vite
+# Personal Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![CI](https://github.com/jmBustaf/personal-website/actions/workflows/ci.yml/badge.svg)](https://github.com/jmBustaf/personal-website/actions/workflows/ci.yml)
+[![Deploy](https://github.com/jmBustaf/personal-website/actions/workflows/deploy.yml/badge.svg)](https://github.com/jmBustaf/personal-website/actions/workflows/deploy.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.8.3-blue.svg)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-19.1.1-blue.svg)](https://reactjs.org/)
+[![Vite](https://img.shields.io/badge/Vite-7.1.7-purple.svg)](https://vitejs.dev/)
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4.0-cyan.svg)](https://tailwindcss.com/)
 
-Currently, two official plugins are available:
+A modern, professional personal website built with React, TypeScript, Vite, and TailwindCSS. Features automated CI/CD with GitHub Actions, professional code quality tools, and optimized performance.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+[View Live Site](https://jmbustaf.github.io/personal-website/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- ⚡ **Vite** - Lightning fast build tool
+- ⚛️ **React 19.1.1** - Latest React with concurrent features
+- 🔷 **TypeScript 5.8.3** - Type-safe development
+- 🎨 **TailwindCSS 3.4.0** - Utility-first CSS framework
+- 🔍 **ESLint v9** - Professional code linting
+- 💅 **Prettier** - Code formatting
+- 🐕 **Husky** - Git hooks for quality assurance
+- 🚀 **GitHub Actions** - Automated CI/CD
+- 📦 **Dependabot** - Automated dependency updates
+- 🔒 **Security** - Automated security audits
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Frontend**: React 19.1.1, TypeScript 5.8.3
+- **Build Tool**: Vite 7.1.7
+- **Styling**: TailwindCSS 3.4.0
+- **Code Quality**: ESLint, Prettier, Husky
+- **CI/CD**: GitHub Actions
+- **Deployment**: GitHub Pages
+- **Package Manager**: npm
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🚀 Getting Started
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
+### Prerequisites
+
+- Node.js 22.x or higher
+- npm 10.x or higher
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/jmBustaf/personal-website.git
+cd personal-website
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+2. Install dependencies:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x';
-import reactDom from 'eslint-plugin-react-dom';
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
+```bash
+npm install
 ```
+
+3. Start the development server:
+
+```bash
+npm run dev
+```
+
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 📜 Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+- `npm run lint:fix` - Fix ESLint errors
+- `npm run format` - Format code with Prettier
+- `npm run format:check` - Check code formatting
+- `npm run type-check` - Run TypeScript type checking
+- `npm run clean` - Clean build artifacts
+
+## 🏗️ Project Structure
+
+```
+src/
+├── components/          # Reusable components
+│   ├── ui/             # UI components
+│   └── layout/         # Layout components
+├── pages/              # Page components
+├── hooks/              # Custom React hooks
+├── assets/             # Static assets
+│   ├── images/         # Image files
+│   └── icons/          # Icon files
+├── styles/             # Additional styles
+├── contexts/           # React contexts
+├── services/           # API services
+└── constants/          # Application constants
+```
+
+## 🔧 Configuration
+
+### ESLint
+
+Professional ESLint configuration with TypeScript, React, and accessibility rules.
+
+### Prettier
+
+Code formatting with consistent style across the project.
+
+### TypeScript
+
+Strict TypeScript configuration with path mapping and modern features.
+
+### TailwindCSS
+
+Custom TailwindCSS configuration with design system and utilities.
+
+## 🚀 Deployment
+
+The project is automatically deployed to GitHub Pages on every push to the `main` branch.
+
+### Manual Deployment
+
+```bash
+npm run build
+# Deploy the dist/ folder to your hosting provider
+```
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature/amazing-feature`
+3. Commit your changes: `git commit -m 'Add amazing feature'`
+4. Push to the branch: `git push origin feature/amazing-feature`
+5. Open a Pull Request
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 👨‍💻 Author
+
+**Juan Manuel Bustamante**
+
+- GitHub: [@jmBustaf](https://github.com/jmBustaf)
+- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+
+## 🙏 Acknowledgments
+
+- [Vite](https://vitejs.dev/) for the amazing build tool
+- [React](https://reactjs.org/) for the powerful UI library
+- [TailwindCSS](https://tailwindcss.com/) for the utility-first CSS framework
+- [TypeScript](https://www.typescriptlang.org/) for type safety

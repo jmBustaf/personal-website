@@ -1,8 +1,27 @@
 {
-  "name": "website",
+  "name": "personal-website",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "description": "A modern, professional personal website built with React, TypeScript, Vite, and TailwindCSS",
+  "keywords": [
+    "react",
+    "typescript",
+    "vite",
+    "tailwindcss",
+    "portfolio",
+    "personal-website"
+  ],
+  "author": "Juan Manuel Bustamante <jmbustaf@example.com>",
+  "homepage": "https://jmbustaf.github.io/personal-website/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jmBustaf/personal-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jmBustaf/personal-website/issues"
+  },
+  "license": "MIT",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

@@ -38,7 +38,7 @@ jobs:
           body: |
             ## Changes in this Release
             - Automated release from tag ${{ github.ref }}
-            - Built with Node.js ${{ node-version }}
+            - Built with Node.js 22
             - Build artifacts included
 
             ## Build Information
